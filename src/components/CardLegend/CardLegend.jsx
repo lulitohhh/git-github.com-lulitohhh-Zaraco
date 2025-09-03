@@ -26,12 +26,10 @@ const LeyendaDetails = ({ leyenda, personaje }) => {
         />
       )}
 
-      
       <div className="leyenda-section">
        <p> <i>{leyenda.lore}</i></p>
       </div>
 
-      {/* Condición de victoria */}
       <div className="leyenda-section">
         <p><strong>Condición de Victoria:</strong> {leyenda.condicionVictoria}</p>
         <h2 className="leyenda-subtitle">Características de la Condición</h2>
@@ -41,9 +39,7 @@ const LeyendaDetails = ({ leyenda, personaje }) => {
           ))}
         </ul>
         </div>
-      
-
-      
+       
         <div className="leyenda-section">
           <h2 className="leyenda-subtitle">Bufos y Debufos del personaje seleccionado</h2>
           <p><strong>Bufo:</strong> {bufo}</p>
